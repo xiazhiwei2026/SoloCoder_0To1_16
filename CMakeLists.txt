@@ -12,7 +12,7 @@ find_package(OpenCV REQUIRED)
 
 include_directories(${OpenCV_INCLUDE_DIRS})
 
-add_executable(GaussianFilterDemo
+add_executable(GaussianFilterDemo WIN32
     main.cpp
     MainWindow.h
     MainWindow.cpp
