@@ -1,0 +1,494 @@
+The system is: Windows - 10.0.22631 - AMD64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler:  
+Build flags: 
+Id flags:  
+
+The output was:
+0
+���� .NET Framework �� Microsoft (R) ��������汾 15.9.21+g9802d43bc3
+��Ȩ����(C) Microsoft Corporation����������Ȩ����
+
+��������ʱ��Ϊ 2026/4/20 15:22:33��
+�ڵ� 1 �ϵ���Ŀ��C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdC\CompilerIdC.vcxproj��(Ĭ��Ŀ��)��
+PrepareForBuild:
+  ���ڴ���Ŀ¼��Debug\����
+  ���ڴ���Ŀ¼��Debug\CompilerIdC.tlog\����
+InitializeBuildStatus:
+  ���ڴ�����Debug\CompilerIdC.tlog\unsuccessfulbuild������Ϊ��ָ����AlwaysCreate����
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /nologo /W0 /WX- /diagnostics:classic /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\" /Fd"Debug\vc141.pdb" /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+  CMakeCCompilerId.c
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:".\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\CompilerIdC.lib" /MACHINE:X64 Debug\CMakeCCompilerId.obj
+  CompilerIdC.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdC\.\CompilerIdC.exe
+PostBuildEvent:
+  for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+  :VCEnd
+  CMAKE_C_COMPILER=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx86\x64\cl.exe
+FinalizeBuildStatus:
+  ����ɾ���ļ���Debug\CompilerIdC.tlog\unsuccessfulbuild����
+  ���ڶԡ�Debug\CompilerIdC.tlog\CompilerIdC.lastbuildstate��ִ�� Touch ����
+�����������Ŀ��C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdC\CompilerIdC.vcxproj��(Ĭ��Ŀ��)�Ĳ�����
+
+�ѳɹ����ɡ�
+    0 ������
+    0 ������
+
+����ʱ�� 00:00:04.39
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+
+The C compiler identification is MSVC, found in "C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/3.11.1/CompilerIdC/CompilerIdC.exe"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler:  
+Build flags: 
+Id flags:  
+
+The output was:
+0
+���� .NET Framework �� Microsoft (R) ��������汾 15.9.21+g9802d43bc3
+��Ȩ����(C) Microsoft Corporation����������Ȩ����
+
+��������ʱ��Ϊ 2026/4/20 15:22:39��
+�ڵ� 1 �ϵ���Ŀ��C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdCXX\CompilerIdCXX.vcxproj��(Ĭ��Ŀ��)��
+PrepareForBuild:
+  ���ڴ���Ŀ¼��Debug\����
+  ���ڴ���Ŀ¼��Debug\CompilerIdCXX.tlog\����
+InitializeBuildStatus:
+  ���ڴ�����Debug\CompilerIdCXX.tlog\unsuccessfulbuild������Ϊ��ָ����AlwaysCreate����
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /nologo /W0 /WX- /diagnostics:classic /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\" /Fd"Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+  CMakeCXXCompilerId.cpp
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:".\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\CompilerIdCXX.lib" /MACHINE:X64 Debug\CMakeCXXCompilerId.obj
+  CompilerIdCXX.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdCXX\.\CompilerIdCXX.exe
+PostBuildEvent:
+  for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+  :VCEnd
+  CMAKE_CXX_COMPILER=C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx86\x64\cl.exe
+FinalizeBuildStatus:
+  ����ɾ���ļ���Debug\CompilerIdCXX.tlog\unsuccessfulbuild����
+  ���ڶԡ�Debug\CompilerIdCXX.tlog\CompilerIdCXX.lastbuildstate��ִ�� Touch ����
+�����������Ŀ��C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CompilerIdCXX\CompilerIdCXX.vcxproj��(Ĭ��Ŀ��)�Ĳ�����
+
+�ѳɹ����ɡ�
+    0 ������
+    0 ������
+
+����ʱ�� 00:00:03.11
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+
+The CXX compiler identification is MSVC, found in "C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/3.11.1/CompilerIdCXX/CompilerIdCXX.exe"
+
+Determining if the C compiler works passed with the following output:
+Change Dir: C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe" "cmTC_5955a.vcxproj" "/p:Configuration=Debug" "/p:VisualStudioVersion=15.0"
+用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+生成启动时间为 2026/4/20 15:22:43。
+节点 1 上的项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标)。
+PrepareForBuild:
+  正在创建目录“cmTC_5955a.dir\Debug\”。
+  正在创建目录“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\”。
+  正在创建目录“cmTC_5955a.dir\Debug\cmTC_5955a.tlog\”。
+InitializeBuildStatus:
+  正在创建“cmTC_5955a.dir\Debug\cmTC_5955a.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_5955a.dir\Debug\\" /Fd"cmTC_5955a.dir\Debug\vc141.pdb" /Gd /TC /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\testCCompiler.c
+  用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27026.1 版
+  版权所有(C) Microsoft Corporation。保留所有权利。
+  
+  cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_5955a.dir\Debug\\" /Fd"cmTC_5955a.dir\Debug\vc141.pdb" /Gd /TC /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\testCCompiler.c
+  testCCompiler.c
+  
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5955a.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\dlib-19.17\build\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5955a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5955a.lib" /MACHINE:X64  /machine:x64 cmTC_5955a.dir\Debug\testCCompiler.obj
+  cmTC_5955a.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5955a.exe
+FinalizeBuildStatus:
+  正在删除文件“cmTC_5955a.dir\Debug\cmTC_5955a.tlog\unsuccessfulbuild”。
+  正在对“cmTC_5955a.dir\Debug\cmTC_5955a.tlog\cmTC_5955a.lastbuildstate”执行 Touch 任务。
+已完成生成项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标)的操作。
+
+已成功生成。
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+(CheckIntelEnvironmentForVCLibsMKL 目标) -> 
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5955a.vcxproj]
+
+    6 个警告
+    0 个错误
+
+已用时间 00:00:03.30
+
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe" "cmTC_16b45.vcxproj" "/p:Configuration=Debug" "/p:VisualStudioVersion=15.0"
+用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+生成启动时间为 2026/4/20 15:22:49。
+节点 1 上的项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标)。
+PrepareForBuild:
+  正在创建目录“cmTC_16b45.dir\Debug\”。
+  正在创建目录“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\”。
+  正在创建目录“cmTC_16b45.dir\Debug\cmTC_16b45.tlog\”。
+InitializeBuildStatus:
+  正在创建“cmTC_16b45.dir\Debug\cmTC_16b45.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_16b45.dir\Debug\\" /Fd"cmTC_16b45.dir\Debug\vc141.pdb" /Gd /TC /FC /errorReport:queue "D:\cmake\share\cmake-3.11\Modules\CMakeCCompilerABI.c"
+  用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27026.1 版
+  版权所有(C) Microsoft Corporation。保留所有权利。
+  
+  cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_16b45.dir\Debug\\" /Fd"cmTC_16b45.dir\Debug\vc141.pdb" /Gd /TC /FC /errorReport:queue "D:\cmake\share\cmake-3.11\Modules\CMakeCCompilerABI.c"
+  CMakeCCompilerABI.c
+  
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_16b45.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\dlib-19.17\build\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_16b45.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_16b45.lib" /MACHINE:X64  /machine:x64 cmTC_16b45.dir\Debug\CMakeCCompilerABI.obj
+  cmTC_16b45.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_16b45.exe
+FinalizeBuildStatus:
+  正在删除文件“cmTC_16b45.dir\Debug\cmTC_16b45.tlog\unsuccessfulbuild”。
+  正在对“cmTC_16b45.dir\Debug\cmTC_16b45.tlog\cmTC_16b45.lastbuildstate”执行 Touch 任务。
+已完成生成项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标)的操作。
+
+已成功生成。
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+(CheckIntelEnvironmentForVCLibsMKL 目标) -> 
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_16b45.vcxproj]
+
+    6 个警告
+    0 个错误
+
+已用时间 00:00:02.64
+
+
+Determining if the CXX compiler works passed with the following output:
+Change Dir: C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe" "cmTC_5977a.vcxproj" "/p:Configuration=Debug" "/p:VisualStudioVersion=15.0"
+用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+生成启动时间为 2026/4/20 15:22:54。
+节点 1 上的项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标)。
+PrepareForBuild:
+  正在创建目录“cmTC_5977a.dir\Debug\”。
+  正在创建目录“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\”。
+  正在创建目录“cmTC_5977a.dir\Debug\cmTC_5977a.tlog\”。
+InitializeBuildStatus:
+  正在创建“cmTC_5977a.dir\Debug\cmTC_5977a.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5977a.dir\Debug\\" /Fd"cmTC_5977a.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\testCXXCompiler.cxx
+  用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27026.1 版
+  版权所有(C) Microsoft Corporation。保留所有权利。
+  
+  cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5977a.dir\Debug\\" /Fd"cmTC_5977a.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\testCXXCompiler.cxx
+  testCXXCompiler.cxx
+  
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5977a.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\dlib-19.17\build\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5977a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5977a.lib" /MACHINE:X64  /machine:x64 cmTC_5977a.dir\Debug\testCXXCompiler.obj
+  cmTC_5977a.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5977a.exe
+FinalizeBuildStatus:
+  正在删除文件“cmTC_5977a.dir\Debug\cmTC_5977a.tlog\unsuccessfulbuild”。
+  正在对“cmTC_5977a.dir\Debug\cmTC_5977a.tlog\cmTC_5977a.lastbuildstate”执行 Touch 任务。
+已完成生成项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标)的操作。
+
+已成功生成。
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+(CheckIntelEnvironmentForVCLibsMKL 目标) -> 
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5977a.vcxproj]
+
+    6 个警告
+    0 个错误
+
+已用时间 00:00:02.76
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe" "cmTC_18acd.vcxproj" "/p:Configuration=Debug" "/p:VisualStudioVersion=15.0"
+用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+生成启动时间为 2026/4/20 15:22:58。
+节点 1 上的项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标)。
+PrepareForBuild:
+  正在创建目录“cmTC_18acd.dir\Debug\”。
+  正在创建目录“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\”。
+  正在创建目录“cmTC_18acd.dir\Debug\cmTC_18acd.tlog\”。
+InitializeBuildStatus:
+  正在创建“cmTC_18acd.dir\Debug\cmTC_18acd.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_18acd.dir\Debug\\" /Fd"cmTC_18acd.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue "D:\cmake\share\cmake-3.11\Modules\CMakeCXXCompilerABI.cpp"
+  用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27026.1 版
+  版权所有(C) Microsoft Corporation。保留所有权利。
+  
+  cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_18acd.dir\Debug\\" /Fd"cmTC_18acd.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue "D:\cmake\share\cmake-3.11\Modules\CMakeCXXCompilerABI.cpp"
+  CMakeCXXCompilerABI.cpp
+  
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_18acd.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\dlib-19.17\build\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_18acd.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_18acd.lib" /MACHINE:X64  /machine:x64 cmTC_18acd.dir\Debug\CMakeCXXCompilerABI.obj
+  cmTC_18acd.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_18acd.exe
+FinalizeBuildStatus:
+  正在删除文件“cmTC_18acd.dir\Debug\cmTC_18acd.tlog\unsuccessfulbuild”。
+  正在对“cmTC_18acd.dir\Debug\cmTC_18acd.tlog\cmTC_18acd.lastbuildstate”执行 Touch 任务。
+已完成生成项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标)的操作。
+
+已成功生成。
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+(CheckIntelEnvironmentForVCLibsMKL 目标) -> 
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_18acd.vcxproj]
+
+    6 个警告
+    0 个错误
+
+已用时间 00:00:03.33
+
+
+
+
+Detecting CXX [] compiler features compiled with the following output:
+Change Dir: C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"C:/Program Files (x86)/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe" "cmTC_5d173.vcxproj" "/p:Configuration=Debug" "/p:VisualStudioVersion=15.0"
+用于 .NET Framework 的 Microsoft (R) 生成引擎版本 15.9.21+g9802d43bc3
+版权所有(C) Microsoft Corporation。保留所有权利。
+
+生成启动时间为 2026/4/20 15:23:04。
+节点 1 上的项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标)。
+PrepareForBuild:
+  正在创建目录“cmTC_5d173.dir\Debug\”。
+  正在创建目录“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\”。
+  正在创建目录“cmTC_5d173.dir\Debug\cmTC_5d173.tlog\”。
+InitializeBuildStatus:
+  正在创建“cmTC_5d173.dir\Debug\cmTC_5d173.tlog\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\CL.exe /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5d173.dir\Debug\\" /Fd"cmTC_5d173.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\feature_tests.cxx
+  用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.16.27026.1 版
+  版权所有(C) Microsoft Corporation。保留所有权利。
+  
+  cl /c /Zi /W3 /WX- /diagnostics:classic /Od /Ob0 /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /D CPU_ONLY /D _SCL_SECURE_NO_WARNINGS /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D USE_LMDB /D USE_OPENCV /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_5d173.dir\Debug\\" /Fd"cmTC_5d173.dir\Debug\vc141.pdb" /Gd /TP /FC /errorReport:queue C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\feature_tests.cxx
+  feature_tests.cxx
+  
+Link:
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5d173.exe" /INCREMENTAL /NOLOGO /LIBPATH:"D:\dlib-19.17\build\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5d173.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/CMakeTmp/Debug/cmTC_5d173.lib" /MACHINE:X64  /machine:x64 cmTC_5d173.dir\Debug\feature_tests.obj
+  cmTC_5d173.vcxproj -> C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\Debug\cmTC_5d173.exe
+FinalizeBuildStatus:
+  正在删除文件“cmTC_5d173.dir\Debug\cmTC_5d173.tlog\unsuccessfulbuild”。
+  正在对“cmTC_5d173.dir\Debug\cmTC_5d173.tlog\cmTC_5d173.lastbuildstate”执行 Touch 任务。
+已完成生成项目“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标)的操作。
+
+已成功生成。
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+(CheckIntelEnvironmentForVCLibsMKL 目标) -> 
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(37,5): warning : Could not expand MKLProductDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(38,5): warning : Could not expand MKLMajorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(39,5): warning : Could not expand MKLMinorVersion variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(40,5): warning : Could not expand MKLIncludeDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(41,5): warning : Could not expand MKLLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+
+“C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj”(默认目标) (1) ->
+  C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\VC\VCTargets\Platforms\x64\PlatformToolsets\v141\ImportAfter\Intel.Libs.MKL.v141.targets(42,5): warning : Could not expand OmpLibDir variable. Corresponding version of Intel(R) MKL is not installed or the registry information may be incorrect.  [C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\CMakeTmp\cmTC_5d173.vcxproj]
+
+    6 个警告
+    0 个错误
+
+已用时间 00:00:02.96
+
+
+    Feature record: CXX_FEATURE:1cxx_aggregate_default_initializers
+    Feature record: CXX_FEATURE:1cxx_alias_templates
+    Feature record: CXX_FEATURE:1cxx_alignas
+    Feature record: CXX_FEATURE:1cxx_alignof
+    Feature record: CXX_FEATURE:1cxx_attributes
+    Feature record: CXX_FEATURE:1cxx_attribute_deprecated
+    Feature record: CXX_FEATURE:1cxx_auto_type
+    Feature record: CXX_FEATURE:1cxx_binary_literals
+    Feature record: CXX_FEATURE:1cxx_constexpr
+    Feature record: CXX_FEATURE:1cxx_contextual_conversions
+    Feature record: CXX_FEATURE:1cxx_decltype
+    Feature record: CXX_FEATURE:1cxx_decltype_auto
+    Feature record: CXX_FEATURE:1cxx_decltype_incomplete_return_types
+    Feature record: CXX_FEATURE:1cxx_default_function_template_args
+    Feature record: CXX_FEATURE:1cxx_defaulted_functions
+    Feature record: CXX_FEATURE:1cxx_defaulted_move_initializers
+    Feature record: CXX_FEATURE:1cxx_delegating_constructors
+    Feature record: CXX_FEATURE:1cxx_deleted_functions
+    Feature record: CXX_FEATURE:1cxx_digit_separators
+    Feature record: CXX_FEATURE:1cxx_enum_forward_declarations
+    Feature record: CXX_FEATURE:1cxx_explicit_conversions
+    Feature record: CXX_FEATURE:1cxx_extended_friend_declarations
+    Feature record: CXX_FEATURE:1cxx_extern_templates
+    Feature record: CXX_FEATURE:1cxx_final
+    Feature record: CXX_FEATURE:1cxx_func_identifier
+    Feature record: CXX_FEATURE:1cxx_generalized_initializers
+    Feature record: CXX_FEATURE:1cxx_generic_lambdas
+    Feature record: CXX_FEATURE:1cxx_inheriting_constructors
+    Feature record: CXX_FEATURE:1cxx_inline_namespaces
+    Feature record: CXX_FEATURE:1cxx_lambdas
+    Feature record: CXX_FEATURE:1cxx_lambda_init_captures
+    Feature record: CXX_FEATURE:1cxx_local_type_template_args
+    Feature record: CXX_FEATURE:1cxx_long_long_type
+    Feature record: CXX_FEATURE:1cxx_noexcept
+    Feature record: CXX_FEATURE:1cxx_nonstatic_member_init
+    Feature record: CXX_FEATURE:1cxx_nullptr
+    Feature record: CXX_FEATURE:1cxx_override
+    Feature record: CXX_FEATURE:1cxx_range_for
+    Feature record: CXX_FEATURE:1cxx_raw_string_literals
+    Feature record: CXX_FEATURE:1cxx_reference_qualified_functions
+    Feature record: CXX_FEATURE:1cxx_return_type_deduction
+    Feature record: CXX_FEATURE:1cxx_right_angle_brackets
+    Feature record: CXX_FEATURE:1cxx_rvalue_references
+    Feature record: CXX_FEATURE:1cxx_sizeof_member
+    Feature record: CXX_FEATURE:1cxx_static_assert
+    Feature record: CXX_FEATURE:1cxx_strong_enums
+    Feature record: CXX_FEATURE:1cxx_template_template_parameters
+    Feature record: CXX_FEATURE:1cxx_thread_local
+    Feature record: CXX_FEATURE:1cxx_trailing_return_types
+    Feature record: CXX_FEATURE:1cxx_unicode_literals
+    Feature record: CXX_FEATURE:1cxx_uniform_initialization
+    Feature record: CXX_FEATURE:1cxx_unrestricted_unions
+    Feature record: CXX_FEATURE:1cxx_user_literals
+    Feature record: CXX_FEATURE:1cxx_variable_templates
+    Feature record: CXX_FEATURE:1cxx_variadic_macros
+    Feature record: CXX_FEATURE:1cxx_variadic_templates
