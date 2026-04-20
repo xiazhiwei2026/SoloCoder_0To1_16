@@ -273,6 +273,10 @@ void MainWindow::displayImage(QLabel* label, const cv::Mat& image)
     }
 
     QPixmap pixmap = QPixmap::fromImage(qImage);
-    QSize labelSize = label->size();
+    QSize labelSize = label->minimumSize();
+    if (labelSize.width() <= 0 || labelSize.height() <= 0) {
+        labelSize = QSize(400, 300);
+    }
     label->setPixmap(pixmap.scaled(labelSize, Qt::KeepAspectRatio, Qt::SmoothTransformation));
+    label->adjustSize();
 }
