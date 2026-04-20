@@ -1,0 +1,3 @@
+C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/GaussianFilterDemo.dir
+C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/ZERO_CHECK.dir

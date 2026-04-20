@@ -1,0 +1,396 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{258F50EE-540B-3075-BF6B-0F932B588C7C}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.17763.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>GaussianFilterDemo</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">GaussianFilterDemo.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">GaussianFilterDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">GaussianFilterDemo.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">GaussianFilterDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">GaussianFilterDemo.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">GaussianFilterDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">GaussianFilterDemo.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">GaussianFilterDemo</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Debug;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>Debug/</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;QT_CORE_LIB;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;QT_CORE_LIB;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR=\"Debug\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Debug;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Debug;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <Message>Automatic MOC and UIC for target GaussianFilterDemo</Message>
+      <Command>setlocal
+cd C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/GaussianFilterDemo_autogen.dir/AutogenInfo.cmake Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\Anaconda3\Library\lib\Qt5Widgets.lib;D:\Anaconda3\Library\lib\Qt5Gui.lib;D:\Anaconda3\Library\lib\opencv_gapi401.lib;D:\Anaconda3\Library\lib\opencv_stitching401.lib;D:\Anaconda3\Library\lib\opencv_aruco401.lib;D:\Anaconda3\Library\lib\opencv_bgsegm401.lib;D:\Anaconda3\Library\lib\opencv_ccalib401.lib;D:\Anaconda3\Library\lib\opencv_dnn_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_dpm401.lib;D:\Anaconda3\Library\lib\opencv_face401.lib;D:\Anaconda3\Library\lib\opencv_fuzzy401.lib;D:\Anaconda3\Library\lib\opencv_hfs401.lib;D:\Anaconda3\Library\lib\opencv_img_hash401.lib;D:\Anaconda3\Library\lib\opencv_line_descriptor401.lib;D:\Anaconda3\Library\lib\opencv_reg401.lib;D:\Anaconda3\Library\lib\opencv_rgbd401.lib;D:\Anaconda3\Library\lib\opencv_saliency401.lib;D:\Anaconda3\Library\lib\opencv_stereo401.lib;D:\Anaconda3\Library\lib\opencv_structured_light401.lib;D:\Anaconda3\Library\lib\opencv_superres401.lib;D:\Anaconda3\Library\lib\opencv_surface_matching401.lib;D:\Anaconda3\Library\lib\opencv_tracking401.lib;D:\Anaconda3\Library\lib\opencv_videostab401.lib;D:\Anaconda3\Library\lib\opencv_xfeatures2d401.lib;D:\Anaconda3\Library\lib\opencv_xobjdetect401.lib;D:\Anaconda3\Library\lib\opencv_xphoto401.lib;D:\Anaconda3\Library\lib\Qt5Core.lib;D:\Anaconda3\Library\lib\qtmain.lib;D:\Anaconda3\Library\lib\opencv_shape401.lib;D:\Anaconda3\Library\lib\opencv_phase_unwrapping401.lib;D:\Anaconda3\Library\lib\opencv_optflow401.lib;D:\Anaconda3\Library\lib\opencv_ximgproc401.lib;D:\Anaconda3\Library\lib\opencv_datasets401.lib;D:\Anaconda3\Library\lib\opencv_plot401.lib;D:\Anaconda3\Library\lib\opencv_text401.lib;D:\Anaconda3\Library\lib\opencv_dnn401.lib;D:\Anaconda3\Library\lib\opencv_ml401.lib;D:\Anaconda3\Library\lib\opencv_video401.lib;D:\Anaconda3\Library\lib\opencv_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_calib3d401.lib;D:\Anaconda3\Library\lib\opencv_features2d401.lib;D:\Anaconda3\Library\lib\opencv_flann401.lib;D:\Anaconda3\Library\lib\opencv_highgui401.lib;D:\Anaconda3\Library\lib\opencv_videoio401.lib;D:\Anaconda3\Library\lib\opencv_imgcodecs401.lib;D:\Anaconda3\Library\lib\opencv_photo401.lib;D:\Anaconda3\Library\lib\opencv_imgproc401.lib;D:\Anaconda3\Library\lib\opencv_core401.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/Debug/GaussianFilterDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/Debug/GaussianFilterDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Release;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>Release/</AssemblerListingLocation>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR=\"Release\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Release;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_Release;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <Message>Automatic MOC and UIC for target GaussianFilterDemo</Message>
+      <Command>setlocal
+cd C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/GaussianFilterDemo_autogen.dir/AutogenInfo.cmake Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\Anaconda3\Library\lib\Qt5Widgets.lib;D:\Anaconda3\Library\lib\Qt5Gui.lib;D:\Anaconda3\Library\lib\opencv_gapi401.lib;D:\Anaconda3\Library\lib\opencv_stitching401.lib;D:\Anaconda3\Library\lib\opencv_aruco401.lib;D:\Anaconda3\Library\lib\opencv_bgsegm401.lib;D:\Anaconda3\Library\lib\opencv_ccalib401.lib;D:\Anaconda3\Library\lib\opencv_dnn_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_dpm401.lib;D:\Anaconda3\Library\lib\opencv_face401.lib;D:\Anaconda3\Library\lib\opencv_fuzzy401.lib;D:\Anaconda3\Library\lib\opencv_hfs401.lib;D:\Anaconda3\Library\lib\opencv_img_hash401.lib;D:\Anaconda3\Library\lib\opencv_line_descriptor401.lib;D:\Anaconda3\Library\lib\opencv_reg401.lib;D:\Anaconda3\Library\lib\opencv_rgbd401.lib;D:\Anaconda3\Library\lib\opencv_saliency401.lib;D:\Anaconda3\Library\lib\opencv_stereo401.lib;D:\Anaconda3\Library\lib\opencv_structured_light401.lib;D:\Anaconda3\Library\lib\opencv_superres401.lib;D:\Anaconda3\Library\lib\opencv_surface_matching401.lib;D:\Anaconda3\Library\lib\opencv_tracking401.lib;D:\Anaconda3\Library\lib\opencv_videostab401.lib;D:\Anaconda3\Library\lib\opencv_xfeatures2d401.lib;D:\Anaconda3\Library\lib\opencv_xobjdetect401.lib;D:\Anaconda3\Library\lib\opencv_xphoto401.lib;D:\Anaconda3\Library\lib\Qt5Core.lib;D:\Anaconda3\Library\lib\qtmain.lib;D:\Anaconda3\Library\lib\opencv_shape401.lib;D:\Anaconda3\Library\lib\opencv_phase_unwrapping401.lib;D:\Anaconda3\Library\lib\opencv_optflow401.lib;D:\Anaconda3\Library\lib\opencv_ximgproc401.lib;D:\Anaconda3\Library\lib\opencv_datasets401.lib;D:\Anaconda3\Library\lib\opencv_plot401.lib;D:\Anaconda3\Library\lib\opencv_text401.lib;D:\Anaconda3\Library\lib\opencv_dnn401.lib;D:\Anaconda3\Library\lib\opencv_ml401.lib;D:\Anaconda3\Library\lib\opencv_video401.lib;D:\Anaconda3\Library\lib\opencv_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_calib3d401.lib;D:\Anaconda3\Library\lib\opencv_features2d401.lib;D:\Anaconda3\Library\lib\opencv_flann401.lib;D:\Anaconda3\Library\lib\opencv_highgui401.lib;D:\Anaconda3\Library\lib\opencv_videoio401.lib;D:\Anaconda3\Library\lib\opencv_imgcodecs401.lib;D:\Anaconda3\Library\lib\opencv_photo401.lib;D:\Anaconda3\Library\lib\opencv_imgproc401.lib;D:\Anaconda3\Library\lib\opencv_core401.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/Release/GaussianFilterDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/Release/GaussianFilterDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_MinSizeRel;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>MinSizeRel/</AssemblerListingLocation>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR="MinSizeRel";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR=\"MinSizeRel\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_MinSizeRel;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_MinSizeRel;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <Message>Automatic MOC and UIC for target GaussianFilterDemo</Message>
+      <Command>setlocal
+cd C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/GaussianFilterDemo_autogen.dir/AutogenInfo.cmake MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\Anaconda3\Library\lib\Qt5Widgets.lib;D:\Anaconda3\Library\lib\Qt5Gui.lib;D:\Anaconda3\Library\lib\opencv_gapi401.lib;D:\Anaconda3\Library\lib\opencv_stitching401.lib;D:\Anaconda3\Library\lib\opencv_aruco401.lib;D:\Anaconda3\Library\lib\opencv_bgsegm401.lib;D:\Anaconda3\Library\lib\opencv_ccalib401.lib;D:\Anaconda3\Library\lib\opencv_dnn_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_dpm401.lib;D:\Anaconda3\Library\lib\opencv_face401.lib;D:\Anaconda3\Library\lib\opencv_fuzzy401.lib;D:\Anaconda3\Library\lib\opencv_hfs401.lib;D:\Anaconda3\Library\lib\opencv_img_hash401.lib;D:\Anaconda3\Library\lib\opencv_line_descriptor401.lib;D:\Anaconda3\Library\lib\opencv_reg401.lib;D:\Anaconda3\Library\lib\opencv_rgbd401.lib;D:\Anaconda3\Library\lib\opencv_saliency401.lib;D:\Anaconda3\Library\lib\opencv_stereo401.lib;D:\Anaconda3\Library\lib\opencv_structured_light401.lib;D:\Anaconda3\Library\lib\opencv_superres401.lib;D:\Anaconda3\Library\lib\opencv_surface_matching401.lib;D:\Anaconda3\Library\lib\opencv_tracking401.lib;D:\Anaconda3\Library\lib\opencv_videostab401.lib;D:\Anaconda3\Library\lib\opencv_xfeatures2d401.lib;D:\Anaconda3\Library\lib\opencv_xobjdetect401.lib;D:\Anaconda3\Library\lib\opencv_xphoto401.lib;D:\Anaconda3\Library\lib\Qt5Core.lib;D:\Anaconda3\Library\lib\qtmain.lib;D:\Anaconda3\Library\lib\opencv_shape401.lib;D:\Anaconda3\Library\lib\opencv_phase_unwrapping401.lib;D:\Anaconda3\Library\lib\opencv_optflow401.lib;D:\Anaconda3\Library\lib\opencv_ximgproc401.lib;D:\Anaconda3\Library\lib\opencv_datasets401.lib;D:\Anaconda3\Library\lib\opencv_plot401.lib;D:\Anaconda3\Library\lib\opencv_text401.lib;D:\Anaconda3\Library\lib\opencv_dnn401.lib;D:\Anaconda3\Library\lib\opencv_ml401.lib;D:\Anaconda3\Library\lib\opencv_video401.lib;D:\Anaconda3\Library\lib\opencv_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_calib3d401.lib;D:\Anaconda3\Library\lib\opencv_features2d401.lib;D:\Anaconda3\Library\lib\opencv_flann401.lib;D:\Anaconda3\Library\lib\opencv_highgui401.lib;D:\Anaconda3\Library\lib\opencv_videoio401.lib;D:\Anaconda3\Library\lib\opencv_imgcodecs401.lib;D:\Anaconda3\Library\lib\opencv_photo401.lib;D:\Anaconda3\Library\lib\opencv_imgproc401.lib;D:\Anaconda3\Library\lib\opencv_core401.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/MinSizeRel/GaussianFilterDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/MinSizeRel/GaussianFilterDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_RelWithDebInfo;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>RelWithDebInfo/</AssemblerListingLocation>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR="RelWithDebInfo";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;QT_CORE_LIB;QT_NO_DEBUG;QT_WIDGETS_LIB;QT_GUI_LIB;CMAKE_INTDIR=\"RelWithDebInfo\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_RelWithDebInfo;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\include_RelWithDebInfo;D:\Anaconda3\Library\include;D:\Anaconda3\Library\include\qt;D:\Anaconda3\Library\include\qt\QtCore;D:\Anaconda3\Library\.\mkspecs\win32-msvc;D:\Anaconda3\Library\include\qt\QtWidgets;D:\Anaconda3\Library\include\qt\QtGui;D:\Anaconda3\Library\include\qt\QtANGLE;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <Message>Automatic MOC and UIC for target GaussianFilterDemo</Message>
+      <Command>setlocal
+cd C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+D:\cmake\bin\cmake.exe -E cmake_autogen C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/GaussianFilterDemo_autogen.dir/AutogenInfo.cmake RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\Anaconda3\Library\lib\Qt5Widgets.lib;D:\Anaconda3\Library\lib\Qt5Gui.lib;D:\Anaconda3\Library\lib\opencv_gapi401.lib;D:\Anaconda3\Library\lib\opencv_stitching401.lib;D:\Anaconda3\Library\lib\opencv_aruco401.lib;D:\Anaconda3\Library\lib\opencv_bgsegm401.lib;D:\Anaconda3\Library\lib\opencv_ccalib401.lib;D:\Anaconda3\Library\lib\opencv_dnn_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_dpm401.lib;D:\Anaconda3\Library\lib\opencv_face401.lib;D:\Anaconda3\Library\lib\opencv_fuzzy401.lib;D:\Anaconda3\Library\lib\opencv_hfs401.lib;D:\Anaconda3\Library\lib\opencv_img_hash401.lib;D:\Anaconda3\Library\lib\opencv_line_descriptor401.lib;D:\Anaconda3\Library\lib\opencv_reg401.lib;D:\Anaconda3\Library\lib\opencv_rgbd401.lib;D:\Anaconda3\Library\lib\opencv_saliency401.lib;D:\Anaconda3\Library\lib\opencv_stereo401.lib;D:\Anaconda3\Library\lib\opencv_structured_light401.lib;D:\Anaconda3\Library\lib\opencv_superres401.lib;D:\Anaconda3\Library\lib\opencv_surface_matching401.lib;D:\Anaconda3\Library\lib\opencv_tracking401.lib;D:\Anaconda3\Library\lib\opencv_videostab401.lib;D:\Anaconda3\Library\lib\opencv_xfeatures2d401.lib;D:\Anaconda3\Library\lib\opencv_xobjdetect401.lib;D:\Anaconda3\Library\lib\opencv_xphoto401.lib;D:\Anaconda3\Library\lib\Qt5Core.lib;D:\Anaconda3\Library\lib\qtmain.lib;D:\Anaconda3\Library\lib\opencv_shape401.lib;D:\Anaconda3\Library\lib\opencv_phase_unwrapping401.lib;D:\Anaconda3\Library\lib\opencv_optflow401.lib;D:\Anaconda3\Library\lib\opencv_ximgproc401.lib;D:\Anaconda3\Library\lib\opencv_datasets401.lib;D:\Anaconda3\Library\lib\opencv_plot401.lib;D:\Anaconda3\Library\lib\opencv_text401.lib;D:\Anaconda3\Library\lib\opencv_dnn401.lib;D:\Anaconda3\Library\lib\opencv_ml401.lib;D:\Anaconda3\Library\lib\opencv_video401.lib;D:\Anaconda3\Library\lib\opencv_objdetect401.lib;D:\Anaconda3\Library\lib\opencv_calib3d401.lib;D:\Anaconda3\Library\lib\opencv_features2d401.lib;D:\Anaconda3\Library\lib\opencv_flann401.lib;D:\Anaconda3\Library\lib\opencv_highgui401.lib;D:\Anaconda3\Library\lib\opencv_videoio401.lib;D:\Anaconda3\Library\lib\opencv_imgcodecs401.lib;D:\Anaconda3\Library\lib\opencv_photo401.lib;D:\Anaconda3\Library\lib\opencv_imgproc401.lib;D:\Anaconda3\Library\lib\opencv_core401.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/RelWithDebInfo/GaussianFilterDemo.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/RelWithDebInfo/GaussianFilterDemo.pdb</ProgramDataBaseFile>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\cmake\bin\cmake.exe -HC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16 -BC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build --check-stamp-file C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCCompiler.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCXXCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeGenericSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeInitializeConfigs.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\WindowsPaths.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeRCCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeRCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCXXInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5Config.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ModuleLocation.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QVirtualKeyboardPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\OpenCVConfig-version.cmake;D:\Anaconda3\Library\OpenCVConfig.cmake;D:\Anaconda3\Library\lib\OpenCVConfig.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageMessage.cmake;D:\Anaconda3\Library\lib\OpenCVModules.cmake;D:\Anaconda3\Library\lib\OpenCVModules-release.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\cmake\bin\cmake.exe -HC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16 -BC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build --check-stamp-file C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCCompiler.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCXXCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeGenericSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeInitializeConfigs.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\WindowsPaths.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeRCCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeRCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCXXInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5Config.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ModuleLocation.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QVirtualKeyboardPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\OpenCVConfig-version.cmake;D:\Anaconda3\Library\OpenCVConfig.cmake;D:\Anaconda3\Library\lib\OpenCVConfig.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageMessage.cmake;D:\Anaconda3\Library\lib\OpenCVModules.cmake;D:\Anaconda3\Library\lib\OpenCVModules-release.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\cmake\bin\cmake.exe -HC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16 -BC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build --check-stamp-file C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCCompiler.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCXXCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeGenericSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeInitializeConfigs.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\WindowsPaths.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeRCCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeRCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCXXInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5Config.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ModuleLocation.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QVirtualKeyboardPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\OpenCVConfig-version.cmake;D:\Anaconda3\Library\OpenCVConfig.cmake;D:\Anaconda3\Library\lib\OpenCVConfig.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageMessage.cmake;D:\Anaconda3\Library\lib\OpenCVModules.cmake;D:\Anaconda3\Library\lib\OpenCVModules-release.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\cmake\bin\cmake.exe -HC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16 -BC:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build --check-stamp-file C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:/Users/DELL/Downloads/SoloCoder0to1/SoloCoder_0To1_16/CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInitialize.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCCompiler.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeCXXCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeGenericSystem.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeInitializeConfigs.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\WindowsPaths.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\3.11.1\CMakeRCCompiler.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeRCInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCXXInformation.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeLanguageInformation.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake\share\cmake-3.11\Modules\Platform\Windows-MSVC.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeCommonLanguageInclude.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5Config.cmake;D:\Anaconda3\Library\lib\cmake\Qt5\Qt5ModuleLocation.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QVirtualKeyboardPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;D:\cmake\share\cmake-3.11\Modules\CMakeParseArguments.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;D:\Anaconda3\Library\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;D:\Anaconda3\Library\OpenCVConfig-version.cmake;D:\Anaconda3\Library\OpenCVConfig.cmake;D:\Anaconda3\Library\lib\OpenCVConfig.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake\share\cmake-3.11\Modules\FindPackageMessage.cmake;D:\Anaconda3\Library\lib\OpenCVModules.cmake;D:\Anaconda3\Library\lib\OpenCVModules-release.cmake;C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\main.cpp" />
+    <ClInclude Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\MainWindow.h" />
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\MainWindow.cpp" />
+    <ClInclude Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\GaussianFilter.h" />
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\GaussianFilter.cpp" />
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\mocs_compilation.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\ZERO_CHECK.vcxproj">
+      <Project>{C9303DCA-0A2C-3625-B4CE-D3874EB936C0}</Project>
+      <Name>ZERO_CHECK</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
