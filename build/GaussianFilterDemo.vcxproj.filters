@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\GaussianFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\build\GaussianFilterDemo_autogen\mocs_compilation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\MainWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\GaussianFilter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\DELL\Downloads\SoloCoder0to1\SoloCoder_0To1_16\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{E2BED17F-B9DF-379F-A5AB-0EAE82712194}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{262A770E-5FDE-32AB-9F25-A08174614429}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
